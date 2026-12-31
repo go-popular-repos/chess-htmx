@@ -1,6 +1,6 @@
 module github.com/Qinbeans/chess-htmx
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/flosch/pongo2/v6 v6.0.0
@@ -18,5 +18,5 @@ require (
 	golang.org/x/crypto v0.17.0 // indirect
 	golang.org/x/net v0.19.0 // indirect
 	golang.org/x/sys v0.16.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
